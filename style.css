@@ -80,6 +80,7 @@ section p {
 
 section h5 {
     width: 100%;
+    font-size: 1rem;
     max-width: none;
     text-align: center;
 }
@@ -94,6 +95,7 @@ section h5 {
 }
 
 .skills-card h3 {
+    font-size: 1.5rem;
     color: #5a3d5c;
     margin-top: 0;
 }
@@ -149,6 +151,7 @@ section h5 {
     margin-bottom: 20px;}
 
 .project-card h3 {
+    font-size: 1.5rem;
     color: #5a3d5c;}
 
 a {color: #7b477d;}
