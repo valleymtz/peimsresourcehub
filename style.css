@@ -136,7 +136,8 @@ section h5 {
     padding: 15px;
     margin: 20px 0;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-    flex: 1 1 100px;}
+    flex: 1 1 100px;
+    text-align: center;}
 
 .project-card img {
     width: 100%;
@@ -145,16 +146,12 @@ section h5 {
     object-fit: cover;
     border-radius: 8px;
     display: block;
-    margin-bottom: 20px;
-}
+    margin-bottom: 20px;}
 
 .project-card h3 {
-    color: #5a3d5c;
-}
+    color: #5a3d5c;}
 
-a {
-    color: #7b477d;
-}
+a {color: #7b477d;}
 
 blockquote {
     font-size: 1.5rem;
@@ -162,22 +159,18 @@ blockquote {
     text-align: center;
     margin: 2rem auto;
     max-width: 700px;
-    line-height: 1.5;
-}
+    line-height: 1.5;}
 
 blockquote::before,
 blockquote::after {
     font-size: 2rem;
-    font-weight: bold;
-}
+    font-weight: bold;}
 
 blockquote::before {
-    content: "“";
-}
+    content: "“";}
 
 blockquote::after {
-    content: "”";
-}
+    content: "”";}
 
 a:hover {
     color: #eab8d2;
